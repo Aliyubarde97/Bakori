@@ -2,6 +2,7 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faFacebookF, faTwitter, faYoutube, faLinkedinIn } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope, faPhone, faMapMarkerAlt } from '@fortawesome/free-solid-svg-icons';
+import logo from '../../assets/logo.jpeg'
 
 function Footer() {
   const currentYear = new Date().getFullYear();
@@ -29,7 +30,7 @@ function Footer() {
         {/* Column 1: Government Logo & Mission */}
         <div className="flex flex-col items-center md:items-start">
           {/* Ensure your logo path points to a version that looks good on green */}
-          <img src="/path/to/government-logo-white.png" alt="Government Logo" className="h-14 mb-4" />
+          <img src={logo} alt="Government Logo" className="h-14 mb-4" />
           <p className="text-sm leading-relaxed max-w-xs text-green-100">
             Dedicated to serving the public, fostering growth, and ensuring the well-being of our community.
           </p>
@@ -55,7 +56,10 @@ function Footer() {
           <ul className="space-y-3">
             <li className="flex items-center justify-center md:justify-start text-green-100">
               <FontAwesomeIcon icon={faMapMarkerAlt} className="mr-3 text-white" />
-              <address className="not-italic text-base">123 Government Plaza, Capital City, AB 12345</address>
+              <address className="not-italic text-base">Bakori Local Government
+Near Bakori police station along Funtua Road, 
+Bakori, Katsina State
+</address>
             </li>
             <li className="flex items-center justify-center md:justify-start text-green-100">
               <FontAwesomeIcon icon={faPhone} className="mr-3 text-white" />
